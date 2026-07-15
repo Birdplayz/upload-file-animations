@@ -1,0 +1,15 @@
+@property --p {
+    syntax: '<number>';
+    inherits: true;
+    initial-value: 0;
+}
+
+.file_img--ghost {
+    filter: grayscale(1) brightness(.32);
+}
+
+.file_img--live {
+    clip-path: inset(
+        0 0 calc((1 - var(--p)) * 100%) 0
+    );
+}

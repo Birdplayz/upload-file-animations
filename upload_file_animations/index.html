@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload File Animation</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #1e1e1e;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        #zone {
+            width: 500px;
+            min-height: 300px;
+            border: 3px dashed #4aa3ff;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            transition: .2s;
+        }
+
+        #zone:hover {
+            background: rgba(74,163,255,.1);
+        }
+
+        .file {
+            margin-top: 10px;
+            padding: 12px;
+            border-radius: 8px;
+            background: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="zone">
+    <h2>Drop Files Here</h2>
+    <p>Drag and drop files into this box.</p>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
